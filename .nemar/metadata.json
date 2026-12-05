@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Mobile Sleep Lab: Comparison of polysomnographic parameters with a conventional sleep laboratory",
+  "description": "Polysomnography dataset from 15 healthy adults recorded over four nights, comparing a fuel-cell-powered Mobile Sleep Lab housed in a bus with a conventional Human Sleep Lab. Each participant spent two nights at one facility and two at the other. The recordings support assessment of the feasibility of mobile sleep testing, differences in sleep variables between sites and nights, and test-retest reliability by intraclass correlation.",
+  "methods_description": "Fifteen healthy adults underwent polysomnography for four nights, two at the Human Sleep Lab or Mobile Sleep Lab followed by two at the other facility. Sleep variables were compared between sites and nights, and test-retest reliability was assessed with intraclass correlation coefficients. EDF recordings were sampled at 500 Hz.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Suzuki, Chihiro": {
       "orcid": "0000-0002-7272-0299",
@@ -62,6 +67,30 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "mobile sleep lab"
+    },
+    {
+      "term": "test-retest reliability"
+    },
+    {
+      "term": "healthy adults"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.14020530",
@@ -84,48 +113,20 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Mobile Sleep Lab: Comparison of polysomnographic parameters with a conventional sleep laboratory",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "26.15 GB (61 files)"
   ],
   "formats": [
     ".edf",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "description": "Polysomnography dataset comparing sleep measured in a fuel-cell-powered Mobile Sleep Lab bus with sleep in a conventional Human Sleep Lab. Fifteen healthy adults were recorded over four nights, two in each facility, with the order of facilities varied. The data support assessment of differences between sites and nights and of test-retest reliability of sleep variables such as total sleep time and sleep efficiency.",
-  "methods_description": "Fifteen healthy adults underwent polysomnography for four nights: the first two nights at either the Human Sleep Lab or the Mobile Sleep Lab, then two nights at the other facility. Sleep variables were compared across places and nights, and intraclass correlation coefficients were used to assess test-retest reliability. EDF recordings were sampled at 500 Hz.",
-  "keywords": [
-    {
-      "term": "Polysomnography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
-    },
-    {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "mobile sleep laboratory"
-    },
-    {
-      "term": "test-retest reliability"
-    },
-    {
-      "term": "healthy adults"
-    }
-  ],
-  "source_hash": "570bdcda5738127a691c38eab32fc2211f2f65f46194d39b3091c0b02061b37b"
+  "source_hash": "6fbf3c8444c04c6fe6450837915c13a0d213c61f0d6236fef01983dec4de7527"
 }
