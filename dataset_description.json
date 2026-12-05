@@ -27,5 +27,6 @@
     "This study was approved by the Tsukuba Clinical Research and Development Organization (Ethics Review No. R01-392) and was pre-registered in the University hospital Medical Information Network Clinical Trials Registry (UMIN-CTR; UMIN000040114). This study has been conducted based on the tenets of the Declaration of Helsinki."
   ],
   "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001131"
 }
