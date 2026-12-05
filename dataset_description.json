@@ -1,0 +1,31 @@
+{
+  "Name": "Mobile Sleep Lab: Comparison of polysomnographic parameters with a conventional sleep laboratory",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Suzuki, Chihiro",
+    "Suzuki, Yoko",
+    "Abe, Takashi",
+    "Kanbayashi, Takashi",
+    "Fukusumi, Shoji",
+    "Kokubo, Toshio",
+    "Takahara, Isamu",
+    "Yanagisawa, Masashi"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.14020530",
+      "URL": "https://zenodo.org/records/14020530"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0316579",
+    "https://zenodo.org/records/14020530"
+  ],
+  "EthicsApprovals": [
+    "This study was approved by the Tsukuba Clinical Research and Development Organization (Ethics Review No. R01-392) and was pre-registered in the University hospital Medical Information Network Clinical Trials Registry (UMIN-CTR; UMIN000040114). This study has been conducted based on the tenets of the Declaration of Helsinki."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
