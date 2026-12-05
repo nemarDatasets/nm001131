@@ -1,0 +1,131 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Suzuki, Chihiro": {
+      "orcid": "0000-0002-7272-0299",
+      "affiliations": [
+        {
+          "name": "International Institute for Integrative Sleep Medicine (WPI-IIIS), University of Tsukuba"
+        }
+      ]
+    },
+    "Suzuki, Yoko": {
+      "orcid": "0000-0001-7957-1743",
+      "affiliations": [
+        {
+          "name": "International Institute for Integrative Sleep Medicine (WPI-IIIS), University of Tsukuba"
+        }
+      ]
+    },
+    "Abe, Takashi": {
+      "orcid": "0000-0002-4100-1427",
+      "affiliations": [
+        {
+          "name": "International Institute for Integrative Sleep Medicine (WPI-IIIS), University of Tsukuba"
+        }
+      ]
+    },
+    "Kanbayashi, Takashi": {
+      "orcid": "0000-0001-9205-007X",
+      "affiliations": [
+        {
+          "name": "International Institute for Integrative Sleep Medicine (WPI-IIIS), University of Tsukuba"
+        },
+        {
+          "name": "Ibaraki Prefectural Medical Center of Psychiatry"
+        }
+      ]
+    },
+    "Fukusumi, Shoji": {
+      "orcid": "0000-0002-0641-9799",
+      "affiliations": [
+        {
+          "name": "International Institute for Integrative Sleep Medicine (WPI-IIIS), University of Tsukuba"
+        }
+      ]
+    },
+    "Kokubo, Toshio": {},
+    "Takahara, Isamu": {},
+    "Yanagisawa, Masashi": {
+      "orcid": "0000-0002-7358-4022",
+      "affiliations": [
+        {
+          "name": "International Institute for Integrative Sleep Medicine (WPI-IIIS), University of Tsukuba"
+        },
+        {
+          "name": "S'UIMIN Inc."
+        },
+        {
+          "name": "R&D Center for Frontiers of MIRAI in Policy and Technology (F-MIRAI), University of Tsukuba"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.14020530",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0316579",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001131",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001131",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Mobile Sleep Lab: Comparison of polysomnographic parameters with a conventional sleep laboratory",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "26.15 GB (61 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Polysomnography dataset comparing sleep measured in a fuel-cell-powered Mobile Sleep Lab bus with sleep in a conventional Human Sleep Lab. Fifteen healthy adults were recorded over four nights, two in each facility, with the order of facilities varied. The data support assessment of differences between sites and nights and of test-retest reliability of sleep variables such as total sleep time and sleep efficiency.",
+  "methods_description": "Fifteen healthy adults underwent polysomnography for four nights: the first two nights at either the Human Sleep Lab or the Mobile Sleep Lab, then two nights at the other facility. Sleep variables were compared across places and nights, and intraclass correlation coefficients were used to assess test-retest reliability. EDF recordings were sampled at 500 Hz.",
+  "keywords": [
+    {
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "mobile sleep laboratory"
+    },
+    {
+      "term": "test-retest reliability"
+    },
+    {
+      "term": "healthy adults"
+    }
+  ],
+  "source_hash": "570bdcda5738127a691c38eab32fc2211f2f65f46194d39b3091c0b02061b37b"
+}
